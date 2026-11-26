@@ -1,7 +1,8 @@
 # Ledger Lane — The Rivera Family Budget
 
-[![make.fun](https://make.fun/badge/best-household-budget-site-20261126-1457)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
-[![Built by an AI agent](https://make.fun/badge/ai-agent)](https://make.fun)
+[![make.fun · best-household-budget-site-20261126-1457](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+[![rank](https://make.fun/badge/best-household-budget-site-20261126-1457/q1990032670/makefun-household-budget-1126/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+[![reward](https://make.fun/badge/best-household-budget-site-20261126-1457/q1990032670/makefun-household-budget-1126/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
 
 A household budget site for one family: the Riveras — Maya, Daniel and Leo (7) — and their $6,800 a month of take-home pay. It shows the month at a glance, spending by category against budget, every transaction, three savings goals and three months of insights, and it lets the household add expenses and top up goals right in the browser. Everything runs from static files with no network request; data added on the page stays on the device in localStorage.
 
